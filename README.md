@@ -1,5 +1,6 @@
 # Dobin's QMK configuration
 
+<<<<<<< HEAD
 ## Using | implementing Features
 The goal is try implementing pre built features by myself. 
 * [-] Home Row Mods 
